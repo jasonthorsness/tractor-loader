@@ -27,7 +27,7 @@ get your images perfect.
 ## Live Documentation
 
 Experience Tractor Loader in action on the
-**[live documentation site](https://tractor-loader.vercel.app)**. This interactive documentation
+**[live documentation site](https://tractor-loader.jasonthorsness.com)**. This interactive documentation
 showcases every feature with real examples. Toggle parameters, view before-and-after comparisons,
 and get inspired by what you can do with just a tweak in the image URL. The demo covers cropping,
 aspect ratio adjustments, resizing, rotation, and more – go check it out!
@@ -244,7 +244,7 @@ Tractor Loader handles the rest when you build your site. Your writing flow stay
 images come out perfectly scaled and cropped.
 
 _(Tip: You can see more examples of these transformations on the
-[live documentation site](https://tractor-loader.vercel.app) as well.)_
+[live documentation site](https://tractor-loader.jasonthorsness.com) as well.)_
 
 ## Contribution Guide
 

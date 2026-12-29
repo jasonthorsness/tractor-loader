@@ -2,13 +2,12 @@ import "./globals.css";
 import "./prism.css";
 import og from "./og.jpg";
 import type { Metadata } from "next";
-import { Analytics } from "@vercel/analytics/react";
 import { Inter } from "next/font/google";
 
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://tractor-loader.vercel.app"),
+  metadataBase: new URL("https://tractor-loader.jasonthorsness.com"),
   title: "Tractor Loader",
   description: "A webpack loader to help you with your crops and other image adjustments.",
   icons: [
@@ -48,7 +47,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body className={inter.className + " dark:bg-black"}>
         {children}
-        <Analytics />
       </body>
     </html>
   );

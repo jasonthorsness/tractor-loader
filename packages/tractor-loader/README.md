@@ -13,6 +13,6 @@ import cat from "./cat.jpg?crop=0,100,0,100&tractor";
 ```
 
 Documentation and examples are deployed to Vercel:
-[https://tractor-loader.vercel.app/](https://tractor-loader.vercel.app/)
+[https://tractor-loader.jasonthorsness.com/](https://tractor-loader.jasonthorsness.com/)
 
 The source code is available [here](https://github.com/jasonthorsness/tractor-loader).

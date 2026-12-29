@@ -8,4 +8,4 @@ Tractor Loader is a remark plugin that enables Tractor Loader for images in MDX 
 ```
 
 Refer to the
-[installation instructions](https://tractor-loader.vercel.app/#section-overview-installation).
+[installation instructions](https://tractor-loader.jasonthorsness.com/#section-overview-installation).
