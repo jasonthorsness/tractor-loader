@@ -1,9 +1,14 @@
 {
   "name": "tractor-loader-mdx",
   "type": "module",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "A remark plugin that enables Tractor Loader for images in MDX files loaded through @next/mdx",
-  "repository": "https://github.com/jasonthorsness/tractor-loader-mdx",
+  "homepage": "https://tractor-loader.jasonthorsness.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jasonthorsness/tractor-loader.git",
+    "directory": "packages/tractor-loader-mdx"
+  },
   "license": "MIT",
   "author": "Jason Thorsness",
   "main": "dist/index.js",

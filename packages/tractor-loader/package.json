@@ -1,8 +1,13 @@
 {
   "name": "tractor-loader",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "A webpack loader to help you with your crops and other image adjustments.",
-  "repository": "https://github.com/jasonthorsness/tractor-loader",
+  "homepage": "https://tractor-loader.jasonthorsness.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jasonthorsness/tractor-loader.git",
+    "directory": "packages/tractor-loader"
+  },
   "license": "MIT",
   "author": "Jason Thorsness",
   "main": "dist/index.js",
