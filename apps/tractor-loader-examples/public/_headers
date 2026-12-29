@@ -1,3 +1,0 @@
-# Not immutable: this header is also sent with 404s, which must not stick in browsers.
-/_next/static/*
-  Cache-Control: public, max-age=3600
